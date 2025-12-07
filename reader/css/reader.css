@@ -1,0 +1,354 @@
+div#contents_wrap {
+
+    width: 1200px;
+    min-height: 5000px;
+    margin: 250px auto;
+
+}
+
+div#supportmenu_wrap {
+    width: 1200px;
+    height: 50px;
+    background: #f5f5f5;
+    position: relative;
+    left: 0px;
+    top: 0px;
+
+}
+
+nav#supportmenu {
+    width: 300px;
+    height: 100%;
+}
+
+ul#support_list {
+    width: 100%;
+    height: 100%;
+
+}
+
+ul#support_list>li {
+    float: left;
+    text-align: center;
+}
+
+ul#support_list>li:first-child {
+    border-right: 1px solid rgb(228, 228, 228);
+    box-sizing: border-box;
+}
+
+ul#support_list>li>a {
+    color: #46484e;
+}
+
+ul#support_list>li:nth-child(1) {
+    width: 50px;
+    height: 50px;
+    font: normal 16px/50px "Noto Sans";
+}
+
+ul#support_list>li:nth-child(2) {
+    width: 120px;
+    height: 50px;
+    font: normal 16px/50px "Noto Sans";
+}
+
+ul#support_list>li:nth-child(3) {
+    width: 120px;
+    height: 50px;
+    font: normal 16px/50px "Noto Sans";
+    background: #dce0e3;
+
+}
+
+ul.support_submenu {
+    width: 100%;
+    height: 145px;
+    /* background: rgb(223, 223, 223); */
+    line-height: 35px;
+    border-right: solid 1px rgb(188, 188, 188);
+    border-left: solid 1px rgb(192, 192, 192);
+    box-sizing: border-box;
+    box-shadow: 2px 2px rgb(220, 219, 219);
+}
+
+ul.support_submenu>li {
+    width: 100%;
+    height: 25%;
+    border-bottom: solid 1px #acabab;
+    box-sizing: border-box;
+    background: white;
+
+}
+
+ul.support_submenu>li>a {
+    font: normal 12px "Noto Sans KR";
+    color: #626262;
+
+}
+
+ul.support_submenu>li:nth-child(2) {
+    background: #f5f5f5;
+}
+
+ul.support_submenu>li:nth-child(4) {}
+
+nav#print {
+    width: 145px;
+    height: 50px;
+    background: #dce0e3;
+    position: absolute;
+    right: 0px;
+    top: 0px;
+}
+
+ul#print_list {
+    width: 100%;
+    height: 100%;
+
+}
+
+ul#print_list>li {
+    width: 33%;
+    height: 100%;
+    float: left;
+    border-right: solid 1px rgb(184, 184, 184);
+    box-sizing: border-box;
+    text-align: center;
+    padding-top: 15px;
+}
+
+ul#print_list>li:last-child {
+    border: none;
+}
+
+/* 후원메뉴영역끝 */
+
+
+/* 타이틀 */
+div#sponsor_title {
+    width: 320px;
+    height: 120px;
+    margin: 0px auto;
+    text-align: center;
+}
+
+h2#sponsor_text_title {
+    font: normal 30px "Noto Sans KR";
+}
+
+p#sponsor_text_subtitle {
+    font: normal 12px "Noto Sans KR";
+    color: #a1a1a1;
+    margin-top: 5px;
+}
+
+h2#sponsor_text_title::before {
+    content: "";
+    display: block;
+    width: 20px;
+    height: 35px;
+    background: url(/icanband_rwd/images/contents_best/button.png)no-repeat center;
+    margin: 0px auto;
+}
+
+div#sponsor_subwrap {
+    width: 100%;
+    height: 160px;
+}
+
+div.sponsor_info {
+    width: 400px;
+    height: 40px;
+    margin: 0px 500px;
+}
+
+p.sponsor_info_text {
+    font: normal 11px/40px "Noto Sans KR";
+    color: #999999;
+}
+
+p.text1 {
+    text-indent: 50px;
+}
+
+/* 스탭리스트 */
+div#step_wrap {
+    width: 100%;
+    height: 70px;
+    background: url(/sponsor_rwd/images/contents/sponsor_list.png)no-repeat center;
+    background-size: cover;
+}
+
+ul#step_list {
+    width: 100%;
+    height: 100%;
+    margin: 0px 30px;
+    padding-top: 15px;
+    box-sizing: border-box;
+}
+
+ul#step_list>li {
+    float: left;
+    margin-right: 320px;
+}
+
+p.step_list_title {
+    font: bold 10px "Noto Sans KR";
+    color: gray;
+}
+
+p.step_list_subtitle {
+    font: bold 13px "Noto Sans KR";
+    color: gray;
+}
+
+p.main1 {
+    color: white;
+}
+
+p.main2 {
+    color: white;
+}
+
+/* 후원종류 */
+div#area_allwrap {
+    width: 100%;
+    height: 990px;
+}
+
+div#area_wrap {
+    width: 100%;
+    height: 170px;
+
+}
+
+div.area_inwrap {
+    width: 100%;
+    height: 40px;
+    border-bottom: solid 1px gray;
+    box-sizing: border-box;
+}
+
+div.area_title {
+    width: 120px;
+    height: 40px;
+    float: left;
+
+}
+
+p.area_text_title {
+    font: bold 14px "Noto Sans KR";
+    text-indent: 5px;
+}
+
+i.i_color {
+    color: #18adb5;
+}
+
+p.text2 {
+    text-indent: 195px;
+}
+
+div#stacore_wrap {
+    width: 100%;
+    height: 50px;
+    border-bottom: solid 1px gray;
+    box-sizing: border-box;
+    padding-left: 30px;
+
+}
+
+p#mikaman_text {
+    width: 200px;
+    height: 50px;
+    float: left;
+    font: normal 12px "Noto Sans KR";
+    color: #333333;
+    margin-right: 50px;
+    border-right: solid 1px gray;
+    box-sizing: border-box;
+    padding-top: 15px;
+}
+
+p#mikaman_input {
+    width: 870px;
+    height: 50px;
+    padding-top: 15px;
+    box-sizing: border-box;
+}
+
+div#sum_wrap {
+    width: 100%;
+    height: 50px;
+    border-bottom: solid 1px gray;
+    box-sizing: border-box;
+    padding-left: 30px;
+    padding-top: 15px;
+    background: #f5f5f5;
+}
+
+p.area_text_all {
+    font: bold 12px "Noto Sans KR";
+    color: #333333;
+}
+
+p.sum_text {
+    float: left;
+    margin-right: 200px;
+}
+
+div#info_wrap {
+    width: 100%;
+    height: 820px;
+}
+
+p.text3 {
+    text-indent: 260px;
+}
+
+span.area_span_all {
+    color: #18adb5;
+}
+
+form#user_info {
+    width: 100%;
+    height: 530px;
+}
+
+table#consult_table {
+    width: 100%;
+    height: 100%;
+}
+
+table#consult_table th {
+    width: 230px;
+    height: 20px;
+    border-right: solid 1px gray;
+    border-bottom: 1px solid gray;
+    box-sizing: border-box;
+    font: bold 12px/50px "Noto Sans KR";
+    color: #333333;
+}
+
+table#consult_table td {
+    width: 670px;
+    height: 20px;
+    padding-left: 30px;
+    box-sizing: border-box;
+    border-bottom: 1px solid gray;
+    box-sizing: border-box;
+    font: normal 12px "Noto Sans KR";
+    color: #999999;
+}
+
+button#next_btn {
+    width: 150px;
+    height: 50px;
+    background: #c63d3d;
+    display: block;
+    margin: 100px auto;
+    border-radius: 5px;
+    color: white;
+    font: bold 14px "Noto Sans KR";
+}

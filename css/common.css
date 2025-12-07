@@ -1,0 +1,269 @@
+/* 공통메뉴시작 */
+a{
+   text-decoration: none;
+   color:black;
+}
+button{
+   border:none;
+}
+.hidden{
+   width:1px;
+   height:1px;
+   font-size:0px;
+   line-height:0px;
+   position: absolute;
+}
+ul#skipmenu_list>li>a:focus{
+   width:100%;
+   height:30px;
+   font-size: 14px;
+   line-height:30px;
+   text-align: center;
+   background: black;
+   color:white;
+   z-index: 999;
+}
+/* 공통메뉴끝 */
+
+/* 헤더영역시작 */
+div#header_wrap{
+   width:100%;
+   height:140px;/*펼쳤을때 접었을때 140px 230px*/
+   position:absolute;
+   left:0px;
+   top:0px;
+   z-index: 9999999;
+   background: rgb(30,87,153);
+background: -moz-linear-gradient(top,  rgba(247,247,247,1) 0%, rgba(247,247,247,1) 50px, rgb(255,255,255,1) 50px, rgba(255,255,255,1) 140px, rgba(255,255,255,0.8) 140px, rgba(255,255,255,0.8) 100%);
+background: -webkit-linear-gradient(top,  rgba(247,247,247,1) 0%,rgba(247,247,247,1) 50px,rgb(255,255,255,1) 50px,rgba(255,255,255,1) 140px,rgba(255,255,255,0.8) 140px,rgba(255,255,255,0.8) 100%);
+background: linear-gradient(to bottom,  rgba(247,247,247,1) 0%,rgba(247,247,247,,1) 50px,rgb(255,255,255,1) 50px,rgba(255,255,255,1) 140px,rgba(255,255,255,0.8) 140px,rgba(255,255,255,0.8) 100%);
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#1e5799', endColorstr='#7db9e8',GradientType=0 );
+}
+header{
+   width:1200px;
+   min-width: 768px;
+   height:100%;
+   margin:0px auto;
+   position:relative;
+   left:0px;
+   top:0px;
+}
+/* 메일폰메뉴시작 */
+ul#mailphone_list{
+   width:320px;
+   height:50px;
+}
+ul#mailphone_list>li{
+   width:150px;
+   height:100%;
+   float:left;
+   text-indent: 5px;
+   margin-left: 10px;
+}
+p.mailphone_text{
+   font:normal 12px/50px "Do Hyeon";
+   color:#bebebe;
+}
+ul#mailphone_list>li:first-child::before{
+   content:"";
+   width:20px;
+   height:20px;
+   display: block;
+   float:left;
+   margin-top: 18px;
+   background: url(/icanband_rwd/images/mailphone_list/mail_01.png)no-repeat center 0px;
+}
+ul#mailphone_list>li:last-child::before{
+   content:"";
+   width:20px;
+   height:20px;
+   float:left;
+   margin-top: 18px;
+   display: block;
+   background: url(/icanband_rwd/images/mailphone_list/phone_02.png)no-repeat center 0px;
+}
+/* 메일폰메뉴끝 */
+
+/* SNS메뉴시작 */
+nav#snsmenu{
+   width:160px;
+   height:20px;
+   position:absolute;
+   right:30px;
+   top:15px;
+}
+ul#snsmenu_list{
+   width:100%;
+   height:100%;
+   display:flex;
+   flex-direction: row;
+   flex-wrap:nowrap;
+   justify-content: space-around;
+}
+/* SNS메뉴끝 */
+
+/* 로고시작 */
+h1#logo{
+   width:133px;
+   height:45px;
+   position:absolute;
+   left:10px;
+   top:70px;
+}
+h1#logo img{
+    width:100%;
+}
+/* 로고끝 */
+
+/* 메인메뉴시작 */
+nav#mainmenu{
+   width:50%;
+   height:120px;
+   position:absolute;
+   left:19.33%;
+   top:80px;
+}
+
+ul#mainmenu_list{
+   width:100%;
+   height:100%;
+   display:flex;
+   flex-wrap:nowrap;
+   flex-direction: row;
+   justify-content: space-around;
+   text-align:center;
+}
+
+ul#mainmenu_list>li{
+   width:15%;
+   height:100%;
+   position: relative;
+   left:0px;
+   top:0px;
+}
+
+ul#mainmenu_list>li>a{
+   font:normal 1em "Do Hyeon";
+   color:#8d8d8d;
+   text-shadow: 1px 1px 1px rgb(252, 235, 235);
+   transition: 0.2s; ease-out;
+   position:relative;
+   left:0px;
+   top:0px;
+}
+
+ul#mainmenu_list>li::after{
+    content:"";
+    display:block;
+    width:100%;
+    height:3px;
+    background:#c63d3d;
+    position:absolute;
+    left:0px;
+    top:35px;
+    transform:scale(0,1);
+    transition:0.5s; ease-out;
+}
+
+ul#mainmenu_list>li.selected::after{
+    transform:scale(1,1);
+}
+
+ul#mainmenu_list>li.selected>a{
+    color:#c63d3d;
+}
+
+ul.submenu_list{
+   width:300px;
+   height:90px;
+   margin-top: 45px;
+   padding-top: 30px;
+   box-sizing: border-box;   
+   position:relative;
+   left:0px;
+   top:-20px; 
+   opacity:0;
+   display:none;
+}
+ul.submenu_list>li{  
+   float:left;
+   margin-right: 20px;   
+}
+ul.submenu_list>li>a{
+   font:normal 1em "Do Hyeon";
+   color:#8d8d8d;
+   transition:0.2s ease-out;
+   position:relative;
+   left:0px;
+   top:0px;
+   z-index: 20;
+}
+
+ul.submenu_list>li>a:hover{
+    color:#c63d3d;
+    
+}
+
+/* 메인메뉴끝 */
+
+/* 앱버튼시작 */
+button#app_btn{
+   width:180px;
+   height:45px;
+   background:#c63d3d;
+   position: absolute;
+   right:30px;
+   top:73px;
+   border-radius: 30px 30px 30px;
+   font:bold 14px "Noto Sans KR";
+   color:white;
+}
+button#app_btn i{
+   margin-left:10px;
+}
+/* 앱버튼끝 */
+
+/* 헤더영역끝 */
+
+/* 푸터영역시작 */
+footer{
+    width:100%;
+    min-width:768px;
+    height:130px;
+    background:#1c1c1c;
+}
+nav#footer_all{
+    width:600px;
+    height:100%;
+    margin:0px auto;
+}
+ul#footer_list{
+    width:100%;
+    height:100%;
+    display:flex;
+    flex-wrap:wrap;
+    flex-direction:row;
+    justify-content:space-around;
+    align-content:center;
+}
+ul#footer_list>li{
+    width:20%;
+    font:normal 12px "Noto Sans";
+    color:gray;
+}
+ul#footer_list>li:last-child{
+    border:none;
+}
+
+/* 미디어스크린 */
+@media screen and (max-width:1200px){
+   header{
+      width:100%;
+      font-size: 0.875em;
+   }
+}
+
+
+
+
+

@@ -1,0 +1,280 @@
+/* 콘텐츠 퍼스널 영역시작 */
+
+div.contents_wrap {
+    width: 100%;
+    height: 980px;
+}
+
+div.contents_inner {
+    width: 1400px;
+    height: 100%;
+    margin: 0px auto;
+}
+
+/* 콘텐츠 퍼스널 영역 끝 */
+
+/* 창작영역시작 */
+
+div.personal_wrap {
+    background: #0d0d0d;
+}
+
+div.creat_wrap {
+    background: #f2f2f2;
+}
+
+div.renewal_wrap {
+    background: #bfbfbf;
+}
+
+div.event_wrap {
+    background: #424242;
+}
+
+div.visual_left {
+
+    width: 50%;
+    height: 100%;
+    float: left;
+    position: relative;
+    left: 0px;
+    top: 0px;
+
+}
+
+div.visual_right {
+
+    width: 50%;
+    height: 100%;
+    float: left;
+    position: relative;
+    left: 0px;
+    top: 0px;
+
+}
+
+div.visual_text_title {
+
+    width: 465px;
+    height: 110px;
+    position: absolute;
+    left: 0px;
+    top: 170px;
+    text-align: center;
+
+}
+
+div.visual_text_subtitle {
+
+    width: 400px;
+    height: 80px;
+    position: absolute;
+    left: 118px;
+    top: 290px;
+    overflow: hidden;
+
+}
+
+p.visual_text_step {
+    font: bold 85px/95px "Noto Sans";
+    color: #0d0d0d;
+    -webkit-text-stroke: 1px rgb(199, 199, 199);
+}
+
+p.visual_text_step_01 {
+
+    -webkit-text-stroke: 0px;
+
+}
+
+p.visual_text_step_03 {
+
+    -webkit-text-stroke: 1px rgb(235, 235, 235);
+
+}
+
+p.visual_text_time {
+    font: bold 80px/80px "Noto Sans";
+    color: #f2f2f2;
+}
+
+p.visual_text_time_01 {
+    color: black;
+    margin-left: 40px;
+}
+
+p.visual_text_time_03 {
+    margin-left: 40px;
+}
+
+dl.visual_text_info {
+    width: 600px;
+    height: 355px;
+    position: absolute;
+    left: 180px;
+    top: 445px;
+}
+
+h2.visual_text_info_title {
+
+    font: bold 28px "Noto Sans KR";
+    color: #f2f2f2;
+    margin-top: 10px;
+
+}
+
+div.visual_text_div {
+    width: 100%;
+    height: 50px;
+}
+
+dt.visual_text_00 {
+    width: auto;
+    font: bold 22px "Noto Sans";
+    color: rgb(228, 228, 228);
+    margin-top: 10px;
+    float: left;
+    margin-right: 10px;
+
+}
+
+dt.visual_text_01 {
+    color: rgb(32, 32, 32);
+    margin-top: 10px;
+}
+
+dt.visual_text_02 {
+    color: rgb(32, 32, 32);
+    margin-top: 10px;
+}
+
+
+dd.visual_text_span {
+    width: 100%;
+    font: normal 18px/50px "Noto Sans KR";
+    color: rgb(223, 223, 223);
+}
+
+dd.visual_text_span_01 {
+    color: rgb(36, 36, 36);
+}
+
+dd.visual_text_span_02 {
+    color: rgb(36, 36, 36);
+}
+
+dd.visual_text_span_03 {
+    color: rgb(241, 241, 241);
+}
+
+div.more_text {
+    width: 250px;
+    height: 50px;
+    position: absolute;
+    left: 180px;
+    top: 670px;
+}
+
+p.more_view::before {
+    content: "";
+    display: block;
+    width: 25px;
+    height: 25px;
+    border-radius: 13px;
+    background: #d8ff00;
+    float: left;
+    margin-top: 15px;
+
+}
+
+p.more_view {
+    text-align: center;
+}
+
+
+
+p.more_view>a {
+    font: bold 24px/50px "Noto Sans";
+    color: white;
+}
+
+p.more_view_01>a {
+    color: rgb(22, 22, 22);
+}
+
+div.visual_img_wrap {
+    width: 310px;
+    height: 660px;
+    border: solid 1px gray;
+    box-sizing: border-box;
+    position: absolute;
+    left: 200px;
+    top: 170px;
+}
+
+div.visual_img {
+    width: 300px;
+    height: 630px;
+    background: url(/portfolio/portfolio_sub/images/port_00.png) no-repeat center;
+    background-size: contain;
+    position: absolute;
+    left: 5px;
+    top: 10px;
+
+}
+
+div.visual_img_01 {
+    background: url(/portfolio/portfolio_sub/images/port_01.jpg) no-repeat center;
+    background-size: contain;
+}
+
+div.visual_img_02 {
+    background: url(/portfolio/portfolio_sub/images/port_02.jpg) no-repeat center;
+    background-size: contain;
+}
+
+div.visual_img_03 {
+    background: url(/portfolio/portfolio_sub/images/port_03.png) no-repeat center;
+    background-size: contain;
+}
+
+/* 창작영역끝 */
+
+/* 더보기영역시작 */
+
+div.more_wrap {
+    width: 100%;
+    position: relative;
+    left: 0px;
+    top: 0px;
+}
+
+div.content_5 {
+    height: 450px;
+    background: #0d0d0d;
+    float: left;
+}
+
+div#more_text {
+    width: 100%;
+    height: 150px;
+    float: left;
+    margin-top: 150px;
+    text-align: center;
+}
+
+p#more_see {
+    font: bold 36px "Noto Sans KR";
+    color: white;
+}
+
+p#more_view {
+    margin-top: 20px;
+}
+
+p#more_view>a {
+    font: bold 26px "Noto Sans";
+    color: white;
+}
+
+/* 더보기영역끝 */

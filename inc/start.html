@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>아이캔밴드</title>
+    <link rel="stylesheet" href="/icanband_rwd/css/reset.css">
+    <link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Noto+Sans&family=Noto+Sans+KR&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/icanband_rwd/css/common.css">
+    <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.css'>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.4.2/gsap.min.js "></script>
+    <script src="/icanband_rwd/js/navi.js"></script>
+    <script>
+
+        let ua = window.navigator.userAgent.toLowerCase();
+        //let mobileWindowWidth
+        if (/iphone/.test(ua) || /android/.test(ua) || /opera/.test(ua) || /bada/.test(ua) || /ipad/.test(ua) || /windows ce/.test(ua)) {
+            document.location.replace("http://qmfntmchl123.dothome.co.kr/icanband_rwd/mobile/index.php");
+        }
+
+
+        window.addEventListener("resize", () => {
+
+            let windowSize = window.innerWidth;
+
+            if (windowSize <= 768) {
+                window.location.replace("http://qmfntmchl123.dothome.co.kr/icanband_rwd/mobile/index.php");
+            }
+        })
+
+    </script>
+
+</head>
+
+<body>
+    <!-- 바로가기메뉴시작 -->
+    <ul id="skipmenu_list">
+        <li><a href="#visual_wrap" class="hidden">메인메뉴바로가기</a></li>
+        <li><a href="#instrument_wrap" class="hidden">본문메뉴바로가기</a></li>
+        <li><a href="#footer_all" class="hidden">하단메뉴바로가기</a></li>
+    </ul>

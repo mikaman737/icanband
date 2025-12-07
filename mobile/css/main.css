@@ -1,0 +1,409 @@
+/* 비쥬얼영역시작 */
+section#visual {
+    width: 100%;
+    height: 300px;
+    /*background:url(/icanband_rwd/mobile/images/main_visual_02.jpg)no-repeat center;
+    background-size: cover;*/
+    position: relative;
+    left: 0px;
+    top: 0px;
+}
+
+h2.visual_text_title {
+    width: 160px;
+    height: 100px;
+    text-align: center;
+    padding-top: 30px;
+    box-sizing: border-box;
+    font: normal 20px/26px "Do Hyeon";
+    color: white;
+    z-index: 1111;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+}
+
+ul#visual_list {
+    width: 2000px;
+    height: 100%;
+}
+
+ul#visual_list>li {
+    width: 100%;
+    height: 100%;
+
+}
+
+ul#visual_list>li:nth-child(1) {
+    background: url(/icanband_rwd/mobile/images/main_visual_01.jpg)no-repeat center;
+    background-size: cover;
+}
+
+ul#visual_list>li:nth-child(2) {
+    background: url(/icanband_rwd/mobile/images/main_visual_02.jpg)no-repeat center;
+    background-size: cover;
+}
+
+ul#visual_list>li:nth-child(3) {
+    background: url(/icanband_rwd/mobile/images/main_visual_03.jpg)no-repeat center;
+    background-size: cover;
+}
+
+/* 비쥬얼영역끝 */
+
+/* 콘텐츠영역시작 */
+main {
+    width: 100%;
+    height: 100%;
+}
+
+/* 악기영역시작 */
+section#instrument {
+    width: 100%;
+    height: 132px;
+}
+
+ul#instrument_list {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+}
+
+ul#instrument_list>li {
+    width: 48px;
+}
+
+ul#instrument_list>li img {
+    width: 100%;
+}
+
+p.instrument_text {
+    margin-top: 15px;
+    font: normal 11px "Noto Sans KR";
+    color: rgb(77, 77, 77)
+}
+
+/* 악기영역끝 */
+/* 콘서트영역시작 */
+section#concert {
+    width: 100%;
+    height: 318px;
+    background: url(/icanband_rwd/mobile/images/concert/concert_01.jpg)no-repeat center;
+    background-size: cover;
+    flex-wrap: nowrap;
+    flex-direction: row;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+div#concert_text {
+    width: 120px;
+    height: 110px;
+    text-align: center;
+}
+
+h2.concert_text_title {
+    font: normal 12px "Noto Sans";
+    color: white;
+    text-shadow: 1px 1px 1px black;
+}
+
+p.concert_text_subtitle {
+    margin-top: 8px;
+    font: normal 44px "Do Hyeon";
+    color: white;
+    text-shadow: 1px 1px 1px black;
+}
+
+/* 콘서트영역끝 */
+
+/*서비스영역시작*/
+section#service {
+    width: 100%;
+    height: 250px;
+    padding-top: 25px;
+    box-sizing: border-box;
+}
+
+div#service_text {
+    width: 200px;
+    height: 35px;
+    padding: 0px 12px;
+    box-sizing: border-box;
+}
+
+h2.service_text_title {
+    font: bold 14px "Noto Sans KR";
+    color: rgb(77, 77, 77);
+}
+
+h2.service_text_title>a {
+    font: bold 14px "Noto Sans KR";
+    color: rgb(77, 77, 77);
+}
+
+ul#service_list {
+    width: 100%;
+    height: 180px;
+}
+
+ul#service_list>li {
+    width: 100%;
+    height: 100%;
+}
+
+ul#service_list>li:nth-child(1) {
+    background: url(/icanband_rwd/mobile/images/service/room4.jpg)no-repeat center;
+    background-size: cover;
+}
+
+/*서비스영역끝*/
+
+/* 인기밴드영역시작 */
+section#bestband {
+    width: 100%;
+    height: 330px;
+    padding: 10px 12px;
+    box-sizing: border-box;
+}
+
+div#bestband_text {
+    width: 200px;
+    height: 60px;
+}
+
+h2.bestband_text_title {
+    font: bold 14px/22px "Noto Sans KR";
+    color: rgb(77, 77, 77);
+}
+
+ul#bestband_list {
+    width: 100%;
+    height: 140px;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    flex-direction: row;
+    text-align: center;
+}
+
+ul#bestband_list>li {}
+
+
+p2.best_num1 {
+    font: normal 12px/50px "Noto Sans KR";
+    color: rgb(77, 77, 77);
+}
+
+ul#bestband_list>li img {
+    width: 100%;
+    border-radius: 100px;
+    display: block;
+}
+
+div#bestband_text_info {
+    width: 100px;
+    height: 70px;
+    margin: 0px auto;
+    text-align: center;
+    margin-top: 25px;
+    z-index: 22;
+}
+
+p.bestband_text_info1 {
+    font: bold 14px/24px "Noto Sans";
+    color: rgb(189, 149, 41);
+}
+
+p.bestband_text_info2 {
+    font: bold 14px "Noto Sans KR";
+    color: rgb(77, 77, 77);
+}
+
+
+button#bestband_more {
+    width: 100%;
+    height: 40px;
+    background: #C63D3D;
+    border-radius: 30px;
+    margin-top: 25px;
+    font: bold 14px "Noto Sans KR";
+    color: white;
+}
+
+/* 인기밴드영역끝 */
+
+/* 버스킹영역시작 */
+section#busking {
+    width: 100%;
+    height: 200px;
+    padding: 0px 12px;
+    box-sizing: border-box;
+    margin-top: 50px;
+}
+
+div#busking_text {
+    width: 130px;
+    height: 50px;
+    padding: 15px 0px;
+    box-sizing: border-box;
+}
+
+h2.busking_text_text {
+    font: bold 14px "Noto Sans KR";
+    color: rgb(54, 54, 54);
+}
+
+span.busking_sub {
+    color: rgb(77, 77, 77);
+}
+
+div#busking_list_all {
+    width: 100%;
+    height: 134px;
+}
+
+ul#busking_list {
+    width: 1000px;
+    height: 100%;
+
+}
+
+ul#busking_list>li {
+    width: 100%;
+}
+
+ul#busking_list>li img {
+    width: 100px;
+    border-radius: 10px;
+}
+
+/* 버스킹영역끝 */
+
+/* 리뷰영역시작 */
+section#review {
+    width: 100%;
+    height: 200px;
+    padding: 0px 12px;
+    box-sizing: border-box;
+}
+
+div#review_text {
+    width: 250px;
+    height: 40px;
+}
+
+div#review_list_all {
+    width: 100%;
+    height: 144px;
+}
+
+ul#review_list {
+    width: 1000px;
+    height: 100%;
+}
+
+ul#review_list>li {
+    width: 30%;
+    height: 100%;
+}
+
+ul#review_list>li>a img {
+    width: 100px;
+}
+
+/* 리뷰영역끝 */
+
+@media screen and (orientation:landscape) {
+
+    /* 비쥬얼영역시작 */
+    section#visual {
+        height: 500px;
+    }
+
+    /* 비쥬얼영역끝 */
+    /* 악기영역시작 */
+    section#instrument {
+        height: 200px;
+    }
+
+    ul#instrument_list>li img {
+        width: 100%;
+    }
+
+    /* 악기영역끝 */
+    /* 인기밴드영역시작 */
+    section#bestband {
+        padding: 25px 12px;
+        box-sizing: border-box;
+    }
+
+    section#bestband {
+        height: 500px;
+    }
+
+    ul#bestband_list {
+        height: 290px;
+    }
+
+    ul#bestband_list>li {
+        height: 230px;
+
+    }
+
+    ul#bestband_list>li img {
+        text-align: center;
+        width: 100%;
+        border-radius: 180px;
+        text-indent: 40px;
+
+    }
+
+    /* 인기밴드영역끝 */
+    /* 버스킹영역시작 */
+    section#busking {
+        height: 270px;
+        margin-top: 50px;
+    }
+
+    div#busking_list_all {
+        height: 250px;
+    }
+
+    ul#busking_list {
+        height: 200px;
+    }
+
+    ul#busking_list>li img {
+        width: 150px;
+    }
+
+    ul#busking_list>li {
+        width: 200px;
+        height: 100%;
+    }
+
+    /* 버스킹영역끝 */
+    /* 리뷰영역시작 */
+    section#review {
+        height: 300px;
+        margin-top: 10px;
+    }
+
+    div#review_list_all {
+        width: 100%;
+        height: 250px;
+    }
+
+    ul#review_list>li>a img {
+        width: 150px;
+    }
+
+    /* 리뷰영역끝 */
+}

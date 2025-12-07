@@ -1,0 +1,90 @@
+/* 비쥬얼영역시작 */
+section#visual{
+    width:100%;
+    height:300px;
+    background: url(/icanband_rwd/mobile/images/concert/concert_01.jpg)no-repeat center;
+    background-size: cover;
+    display:flex;
+    flex:wrap;
+    flex-direction: row;
+    justify-content:center;
+    align-items:center;
+}
+div#visual_text{
+    width:200px;
+    height:50px;
+    text-align: center;
+}
+h2.visual_text_title{
+    font:normal 24px/50px "Do Hyeon";
+    color:white;
+}
+/* 비쥬얼영역끝 */
+/* 크리스마스영역시작 */
+section#christmas{
+    width:100%;
+    height:420px;
+    background: url(/icanband_rwd/mobile/concert/images/concert_info.jpg)no-repeat center;
+    background-size: cover;
+}
+div#christmas_text_all{
+    width:250px;
+    height:100%;
+    margin: 0px auto;
+    text-align: center;
+    padding-top: 40px;
+    box-sizing: border-box;
+}
+h2#christmas_text_title{
+    font:normal 18px "Do Hyeon";
+}
+p.christmas_text_info{
+    font:normal 12px/24px "Noto Sans KR";
+    margin-top: 20px;
+}
+p.christmas_text_song{
+    font:normal 18px "Do Hyeon";
+    margin-top: 20px;
+}
+p.christmas_text_songlist{
+    font:normal 12px/24px "Noto Sans KR";
+    margin-top: 20px;
+}
+/* 크리스마스영역끝 */
+/* 프로젝트영역시작 */
+section#project{
+    width:100%;
+    height:1300px;
+}
+div#project_text_all{
+    width:90%;
+    height:100%;
+    margin: 0px auto;
+    padding-top: 50px;
+    box-sizing: border-box;
+}
+i.deco{
+    margin-right: 10px;
+    color:#c63d3d;
+}
+p.christmas_text_title{
+    font:normal 16px "Do Hyeon";
+}
+p.christmas_text_subtitle{
+    font:normal 12px/22px "Noto Sans KR";
+    margin:25px 0px;
+}
+/* 프로젝트영역끝 */
+div#last_wrap{
+    width:100%;
+    height:50px;
+    background: #c63d3d;
+}
+button#last_btn{
+    width:50%;
+    height:100%;
+    background: #c63d3d;
+    display: block;
+    margin: 0px auto;
+    color:white;
+}

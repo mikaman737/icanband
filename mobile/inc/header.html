@@ -1,0 +1,73 @@
+<script>
+   window.addEventListener("resize", ()=>{
+
+      let windowSize=window.innerWidth;
+
+      if(windowSize>768){
+         window.location.replace("http://qmfntmchl123.dothome.co.kr/icanband_rwd/index.php");
+      }
+   }) 
+   
+</script>
+<script src="/icanband_rwd/mobile/js/mobile_menu.js"></script>
+</head>
+<body>
+
+    <!-- 바로가기메뉴 -->
+   <ul id="skipmenu_list">
+       <li><a href="#" class="hidden">메인메뉴바로가기</a></li>
+       <li><a href="#" class="hidden">본문메뉴바로가기</a></li>
+       <li><a href="#" class="hidden">하단메뉴바로가기</a></li>
+   </ul>
+    <!-- 바로가기메뉴끝 -->
+ 
+    <!-- 헤더영역시작 -->
+    <header>
+        <h1 id="logo">
+            <a href="/icanband_rwd/mobile/index.php"><img src="/icanband_rwd/mobile/images/ican.png" alt="아이캔밴드"></a>
+        </h1>
+
+        <i class="menu_btn fa-solid fa-bars fa-2x"></i>
+        <nav id="mobile_menu">
+            <ul id="mobilelogin_menu">
+                <li><a href="#">로그인</a></li>
+                <li><a href="#">회원가입</a></li>
+            </ul>
+            <i class="x_mark fa-solid fa-xmark"></i>
+            <ul id="menu_list">
+               <li><a href="/icanband_rwd/">Home</a></li>
+               <li><a href="#">아이캔밴드 소개</a>
+                  <span class="mobile_icon"><i class="plus_mark fa-solid fa-plus"></i></span>
+                  <ul class="mobilesubmenu_list">
+                     <li><a href="#">아이캔밴드란?</a></li> 
+                     <li><a href="/icanband_rwd/mobile/service/service.php">아이캔밴드 시설</a></li> 
+                  </ul>
+               </li>
+               <li><a href="#">프로그램</a>
+                  <span class="mobile_icon"><i class="plus_mark fa-solid fa-plus"></i></span>
+                  <ul class="mobilesubmenu_list">
+                     <li><a href="/icanband_rwd/mobile/concert/concert.php">아이캔밴드 공연 프로젝트</a></li> 
+                     <li><a href="#">아이캔밴드 버스킹 프로젝트</a></li> 
+                  </ul>
+               </li>
+               <li><a href="#">장소</a>
+                  <span class="mobile_icon"><i class="plus_mark fa-solid fa-plus"></i></span>
+                  <ul class="mobilesubmenu_list">
+                     <li><a href="#">홍대</a></li> 
+                     <li><a href="#">강남</a></li> 
+                  </ul>
+               </li>
+
+               <li><a href="#">커뮤니티</a>
+                  <span class="mobile_icon"><i class="plus_mark fa-solid fa-plus"></i></span>
+                  <ul class="mobilesubmenu_list">
+                     <li><a href="#">아이캔밴드와 함께하는</a></li> 
+                     <li><a href="#">아이캔밴드 모임</a></li> 
+                  </ul>
+               </li>
+
+            </ul>
+        </nav>
+
+    </header>
+    <!-- 헤더영역끝 -->

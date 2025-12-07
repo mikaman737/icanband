@@ -1,0 +1,460 @@
+div#visual_wrap{
+    width:100%;
+    min-width: 768px;
+    height:600px;
+    margin-top: 140px;
+    position: relative;
+    left:0px;
+    top:0px;
+}
+ul#visual_list{
+    width:100%;
+    height:100%;
+}
+ul#visual_list>li{
+    width:100%;
+    height:100%;
+    position: absolute;
+    left:0px;
+    top:0px;
+}
+section.visual{
+    width:1200px;
+    height:100%;
+    margin:0px auto;
+    position:relative;
+    left:0px;
+    top:0px;
+}
+ul#visual_list>li:nth-child(1){
+    width:100%;
+    height:100%;
+    background: url(/icanband_rwd/instrument/images/guitar_1.jpg)no-repeat center;
+    background-size: cover;
+}
+ul#visual_list>li:nth-child(2){
+    width:100%;
+    height:100%;
+    background: url(/icanband_rwd/instrument/images/guitar_1.jpg)no-repeat center;
+    background-size: cover;
+}
+ul#visual_list>li:nth-child(3){
+    width:100%;
+    height:100%;
+    background: url(/icanband_rwd/instrument/images/guitar_1.jpg)no-repeat center;
+    background-size: cover;
+}
+div.visual_text{
+    width:410px;
+    height:80px;
+    position:absolute;
+    left:50%;
+    margin-left: -17.08%;
+    top:50%;
+    margin-top: -40px;
+    text-align: center;
+}
+h2.visual_text_title{
+    font:normal 48px/80px "Do Hyeon";
+    color:white;
+    text-shadow: 1px 1px 1px rgb(0, 0, 0);
+}
+button#left_btn{
+    width:50px;
+    height:120px;
+    position:absolute;
+    left:3.68%;
+    top:50%;
+    margin-top: -60px;
+    opacity: 0.8;
+    border-radius: 30px 30px 30px;
+ }
+ button#right_btn{
+    width:50px;
+    height:120px;
+    position:absolute;
+    right:3.68%;
+    top:50%;
+    margin-top: -60px;
+    opacity: 0.8;
+    border-radius: 30px 30px 30px;
+ }
+ /* 콘텐츠영역시작 */
+div#contents_wrap{
+    width:100%;
+    min-width: 768px;
+    height:100%;
+}
+div#instrument_wrap{
+    width:100%;
+    height:400px;
+    background:url(/icanband_rwd/images/contents_position/instrument_back.jpg) no-repeat center;
+    background-size: cover;
+}
+section#instrument{
+    width:1200px;
+    height:400px;
+    margin:0px auto;
+    position:relative;
+    left:0px;
+    top:0px;
+}
+ul#instrument_list{
+    width:100%;
+    height:200px;
+    position:absolute;
+    left:0px;
+    top:50%;
+    margin-top:-100px;
+}
+ul#instrument_list>li{
+    width:16.66%;
+    height:100%;
+    float:left;
+    text-align: center;
+}
+p.instrument_text_title{
+    margin-top: 15px;
+    font:normal 1em "Noto Sans";
+    color:#959595;
+}
+p.instrument_text_subtitle{
+    margin-top:15px;
+    font:normal 1.125em "Do Hyeon";
+    color:#4f4f4f;
+}
+/* 악기영역끝 */
+
+/* 얼리버드영역시작 */
+
+div#earlybird_wrap{
+    width:100%;
+    height:700px;
+    background: url(/icanband_rwd/instrument/images/contents_earlybird/early_back_10.jpg) no-repeat center;
+    background-size: cover;
+}
+section#earlybird{
+    width:1200px;
+    height:100%;
+    margin:0px auto;
+    position:relative;
+    left:0px;
+    top:0px;    
+}
+ul#earlybird_list{
+    width:770px;
+    height:260px;
+    position:absolute;
+    left:50%;
+    margin-left:-390px;
+    top:300px;
+}
+ul#earlybird_list>li{
+    width:25%;
+    height:100%;
+    float:left;
+    text-align:center;
+    margin-right:380px;
+}
+ul#earlybird_list>li img{
+    width:80%;
+}
+ul#earlybird_list>li:last-child{
+    margin-right:0px;
+}
+p.earlybird_text{
+    margin-top: 25px;
+    color:white;
+}
+div#earlybird_text_all{
+    width:365px;
+    height:420px;
+    position:absolute;
+    left:50%;
+    margin-left:-182px;
+    top:140px;
+    text-align: center;
+}
+p.earlybird_text_1{
+    margin-bottom:30px;
+    font:bold 24px "Noto Sans";
+    color:white;
+ }
+ p.earlybird_text_2{
+    margin-bottom:30px;
+    font:normal 18px "Noto Sans";
+    text-decoration: line-through;
+    color:white;
+
+ }
+ p.earlybird_text_3{
+    margin-bottom:30px;
+    font:normal 22px "Noto Sans";
+    color:white;
+ }
+ p.earlybird_text_4{
+    margin-bottom:70px;
+    font:bold 24px "Noto Sans";
+    color:white;
+ }
+ p.earlybird_text_5{
+    font:normal 18px "Noto Sans";
+    color:white;
+ }
+/* 얼리버드영역끝 */
+
+/* 인포메이션영역시작*/
+div#infomation_wrap{
+    width:100%;
+    height:3800px;
+}
+section#infomation{
+    width:1200px;
+    height:100%;
+    margin:0px auto;
+}
+ul.infomation_list{
+    width:100%;
+    height:100%;
+}
+ul.infomation_list>li{
+    width:100%;
+    height:950px;
+    box-sizing: border-box;
+}
+div.infomation_all{
+    width:100%;
+    height:475px;
+    padding-top:100px;
+    box-sizing: border-box;
+}
+div.infomation_text_all{
+    width:635px;
+    height:330px;
+    margin:0px auto;
+    text-align: center;
+}
+p.infomation_text_1{
+    font:normal 12px "Noto Sans";
+    color:#959595;
+}
+p.infomation_text_2{
+    font:bold 24px "Noto Sans";
+    color:black;
+    text-decoration: underline;
+    margin-top: 20px;
+}
+p.infomation_text_2::after{
+    content:"";
+    width:100px;
+    height:20px;
+    display: block;
+    background: url(/icanband_rwd/images/contents_best/button.png)no-repeat center;
+    margin:30px auto;
+}
+p.infomation_text_3{
+    font:normal 24px "Noto Sans";
+    color:rgb(36, 36, 36);
+    margin-top: 60px;
+}
+span.infomation_text_span{
+    font:bold 28px "Noto Sans";
+    color:black;
+}
+ul.infomation_text_list{
+    width:100%;
+    height:70px;
+    margin-top: 30px;
+    padding-top:15px;
+    box-sizing: border-box;
+}
+ul.infomation_text_list>li{
+    width:50%;
+    float:left;
+    font:normal 12px "Noto Sans";
+    text-align: center;
+    color:#959595;
+}
+div.infomation_image{
+    width:100%;
+    height:475px;
+}
+div.infomation_image img{
+    width:100%;
+}
+
+/*인포메이션영역끝*/
+
+/* 서비스영역시작 */
+div#service_wrap{
+    width:100%;
+    height:680px;
+ }
+ section#service{
+    width:1200px;
+    height:100%;
+    margin:0px auto;
+    padding-top: 95px;
+    box-sizing: border-box;
+ }
+ section#service div.bestband_title{
+    width:210px;
+    height:140px;
+ }
+ div.bestband_title{
+    width:200px;
+    height:120px;
+    margin:0px auto;
+    text-align: center;
+ }
+ p.bestband_text{
+    font:normal 0.75em "Noto Sans";
+    color:#959595;
+ }
+ p.bestband_subtext{
+    font:bold 1.75em "Noto Sans";
+    margin-top: 20px;
+    text-shadow: 1px 1px 1px rgb(212, 211, 211);
+ }
+ p.bestband_subtext::after{
+    content:"";
+    width:100px;
+    height:80px;
+    display: block;
+    background: url(/icanband_rwd/images/contents_best/button.png)no-repeat center;
+    margin:0px auto;
+ }
+ ul#service_list{
+    width:100%;
+    height:350px;
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-around;
+    align-content: space-around;
+ }
+ ul#service_list img{
+    float:left;
+    margin-right: 10px;
+ }
+ ul#service_list>li{
+    width:30%;
+ }
+ p.service_text{
+    font:bold 14px "Noto Sans";
+    margin-top: 15px;
+ }
+ p.service_subtext{
+    font:normal 12px "Noto Sans";
+    margin-top:10px;
+    color:#959595;
+ }
+ /* 서비스영역끝 */
+ 
+ /* 리뷰영역시작 */
+ div#review_wrap{
+    width:100%;
+    min-width:768px;
+    height:880px;
+    background:url(/icanband_rwd/images/contents_review/review_backimg4.jpg) no-repeat center;
+    background-size: cover;
+ }
+ section#review{
+    width:1200px;
+    height:100%;
+    margin:0px auto;
+    padding-top:95px;
+    box-sizing: border-box;
+ }
+ section#review div.bestband_title{
+    width:195px;
+    height:140px;
+ }
+ ul#review_list{
+    width:100%;
+    height:auto;
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    text-align: center;
+ }
+ ul#review_list>li{
+    width:30%;
+ }
+ ul#review_list>li img{
+    width:100%;
+    border-radius: 30px 30px 30px;
+ }
+ p.review_date{
+    margin-top:20px;
+    font:normal 12px "Noto Sans";
+    color:#6f6f6f;
+    position:relative;
+    left:0px;
+    top:0px;
+ }
+ p.review_date::before{
+    content:"";
+    width:20px;
+    height:20px;
+    background: url(/icanband_rwd/images/contents_review/time.png) no-repeat center;
+    display: block;
+    position: absolute;
+    left:28%;
+    top:0px;
+ }
+ p.review_text{
+    margin-top: 20px;
+    font:bold 16px "Noto Sans";
+    color:rgb(43, 43, 43);
+    text-shadow: 1px 1px 1px rgb(194, 194, 194);
+ }
+ p.review_subtext{
+    margin-top:20px;
+    font:normal 12px "Noto Sans";
+    color:#6e6e6e;
+ }
+ button#plus_button{
+    width:250px;
+    height:60px;
+    background:#333333;
+    display:block;
+    margin:100px auto;
+    border-radius: 30px 30px 30px;
+    font:normal 16px "Noto Sans";
+    color:white;
+ }
+ 
+ /* 리뷰영역끝 */
+
+ /* 미디어스크린 */
+
+ @media screen and (max-width:1200px){
+    section.visual,section#instrument,section#earlybird,section#infomation,section#service,section#review{
+        width:100%;
+}
+    ul#review_list,div#infomation_wrap,ul.infomation_list>li,div.infomation_image{
+        height:auto;
+}
+}
+
+
+ @media screen and (max-width:980px){
+    div#visual_text{
+        margin-left:-28% ;
+}
+    ul#instrument_list>li{
+        float:left;
+        width:33.3%;
+        height:50%;
+        margin-top: 5px;
+}
+    ul#instrument_list{
+        height:400px;
+        top:0px;
+        margin-top: 0px;
+}
+}
+

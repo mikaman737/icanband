@@ -1,0 +1,874 @@
+/* 비쥬얼영역시작 */
+
+
+
+div.content_0 {
+
+    background: #0d0d0d;
+
+}
+
+div.content0_inner {
+
+    width: 1400px;
+    height: 100%;
+    margin: 0px auto;
+    position: relative;
+    left: 0px;
+    top: 0px;
+
+
+}
+
+div#visual_left {
+
+    width: 50%;
+    height: 100%;
+    float: left;
+
+}
+
+
+div#visual_text_title {
+
+    width: 465px;
+    height: 110px;
+    position: absolute;
+    left: 0px;
+    top: 170px;
+
+}
+
+div#visual_text_title.on::after {
+
+    content: "";
+    display: block;
+    width: 220px;
+    height: 3px;
+    background: rgb(165, 165, 165);
+    position: absolute;
+    right: -210px;
+    top: 30px;
+    transition: all ease 0.7s 0s;
+
+}
+
+div#visual_text_title.on::before {
+
+    content: "";
+    display: block;
+    width: 220px;
+    height: 3px;
+    background: rgb(165, 165, 165);
+    position: absolute;
+    right: -210px;
+    top: 60px;
+    transition: all ease-out 0.7s 0s;
+
+}
+
+div#visual_text_subtitle {
+
+    width: 400px;
+    height: 80px;
+    position: absolute;
+    left: 118px;
+    top: 290px;
+    overflow: hidden;
+
+}
+
+p#visual_text_step {
+
+    font: bold 85px/95px "Noto Sans";
+    color: #0d0d0d;
+    -webkit-text-stroke: 1px rgb(199, 199, 199);
+    opacity: 0;
+    transform: translateX(-200px);
+    transition: all ease-out 0.7s 0s;
+
+}
+
+
+p#visual_text_time {
+    font: bold 80px/80px "Noto Sans";
+    color: #f2f2f2;
+    transform: translateX(300px);
+    opacity: 0;
+    transition: all ease-out 0.7s 0s;
+}
+
+div#visual_text_info {
+    width: 420px;
+    height: 275px;
+    position: absolute;
+    left: 280px;
+    top: 445px;
+}
+
+div#visual_text_info.on::after {
+
+    content: "";
+    display: block;
+    width: 3px;
+    height: 230px;
+    background: rgb(165, 165, 165);
+    position: absolute;
+    left: -110px;
+    top: 20px;
+    transition: all ease-out 0.7s 0s;
+
+}
+
+div#visual_text_info.on::before {
+
+    content: "";
+    display: block;
+    width: 3px;
+    height: 230px;
+    background: rgb(165, 165, 165);
+    position: absolute;
+    left: -70px;
+    top: 20px;
+    transition: all ease-out 0.7s 0s;
+
+}
+
+h2#visual_text_info_title {
+
+    font: bold 28px "Noto Sans KR";
+    color: #f2f2f2;
+    margin-top: 10px;
+    transform: translateY(500px);
+    position: relative;
+    left: 50px;
+    top: 0px;
+
+}
+
+h2#visual_text_info_title.on::after {
+
+    content: "";
+    display: block;
+    width: 25px;
+    height: 25px;
+    border-radius: 12px;
+    position: absolute;
+    left: -50px;
+    top: 10px;
+    background: #d8ff00;
+
+}
+
+
+p#visual_text_info_subtitle {
+
+    font: normal 16px/28px "Noto Sans KR";
+    color: rgb(222, 222, 222);
+    margin-top: 20px;
+    transform: translateY(500px);
+
+}
+
+div#visual_img {
+
+    width: 550px;
+    /*600px*/
+    height: 550px;
+    /*600px*/
+    position: absolute;
+    left: 785px;
+    top: 200px;
+    background: url(/portfolio/images/visual/visual_img_00.jpg) no-repeat center;
+    background-size: cover;
+    opacity: 0;
+    transform: translateX(500px);
+}
+
+div#visual_img.on::after {
+
+    content: "";
+    display: block;
+    width: 530px;
+    height: 530px;
+    border: solid 1px rgb(182, 182, 182);
+    box-sizing: border-box;
+    margin: 10px auto;
+    z-index: 33;
+
+}
+
+div#content_1 {
+
+    width: 100%;
+    height: 980px;
+    background: #f2f2f2;
+    position: relative;
+    left: 0px;
+    top: 0px;
+
+}
+
+/* 비쥬얼영역끝 */
+
+/* 컨텐츠영역시작 */
+
+div.content_wrap {
+
+    width: 100%;
+    height: 980px;
+    position: relative;
+    left: 0px;
+    top: 0px;
+    overflow: hidden;
+
+}
+
+section.content_inner {
+
+    width: 1400px;
+    height: 100%;
+    margin: 0px auto;
+
+}
+
+div.content_left {
+
+    width: 50%;
+    height: 100%;
+    float: left;
+    position: relative;
+    left: 0px;
+    top: 0px;
+
+}
+
+div.content_right {
+
+    width: 50%;
+    height: 100%;
+    float: left;
+
+}
+
+div.content_1 {
+
+    background: #f2f2f2;
+
+}
+
+div#content_img {
+
+    width: 700px;
+    height: 420px;
+    margin-top: 100px;
+    position: relative;
+    left: 0px;
+    top: 0px;
+    overflow: hidden;
+
+}
+
+img.tri_top {
+
+    position: absolute;
+    left: 85px;
+    /*85px*/
+    top: -350px;
+    /*50px*/
+    opacity: 0;
+
+}
+
+img.tri_right {
+    position: absolute;
+    left: 700px;
+    /*370px*/
+    top: 55px;
+    /*55px*/
+    z-index: 3;
+    opacity: 0;
+}
+
+img.tri_bottom {
+    position: absolute;
+    left: 85px;
+    /*80px*/
+    top: 500px;
+    /*210px*/
+    opacity: 0;
+}
+
+img.tri_left {
+    position: absolute;
+    left: -300px;
+    /*70px*/
+    top: 55px;
+    /*55px*/
+    opacity: 0;
+}
+
+
+img.center {
+    position: absolute;
+    left: 320px;
+    /*320px*/
+    top: 170px;
+    /*170px*/
+    z-index: 44;
+
+}
+
+div.content_title {
+    width: 100%;
+    height: 45px;
+    padding-top: 120px;
+    box-sizing: border-box;
+    transform: translateY(-500px);
+    opacity: 0;
+    position: relative;
+    left: 0px;
+    top: 0px;
+}
+
+
+
+div.content_title::after {
+    content: "";
+    display: block;
+    width: 25px;
+    height: 25px;
+    border-radius: 12px;
+    background: #d8ff00;
+    position: absolute;
+    left: 220px;
+    top: 130px;
+}
+
+h2.content_text_title {
+    font: normal 32px "Hee boo";
+    color: #0d0d0d;
+    text-align: center;
+}
+
+div#content_bottom_text {
+    width: 360px;
+    height: 100px;
+    margin: 60px auto;
+    overflow: hidden;
+    transform: translateY(300px);
+}
+
+p#content_bottom_text_info {
+    font: normal 16px "Noto Sans KR";
+    text-align: center;
+}
+
+div#content_right_box {
+    width: 655px;
+    height: 530px;
+    margin: 180px auto;
+}
+
+ul#content_skill_list {
+    width: 100%;
+    height: 100%;
+    padding-left: 50px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+ul#content_skill_list>li {
+    width: 100%;
+    height: 25%;
+    overflow: hidden;
+}
+
+div.content_skill_img {
+    width: 70px;
+    height: 100%;
+    background: forestgreen;
+    float: left;
+    transform: translateY(500px);
+    opacity: 0;
+}
+
+div.content_skill_text {
+    width: 625px;
+    height: 100%;
+
+}
+
+h3.content_skill_text_title {
+    font: bold 16px "Noto Sans";
+    margin-left: 30px;
+    text-indent: 30px;
+    color: #0d0d0d;
+    transform: translateX(550px);
+    opacity: 0;
+
+}
+
+p.content_skill_text_subtitle {
+    font: normal 16px "Noto Sans KR";
+    margin-top: 10px;
+    margin-left: 70px;
+    padding-left: 30px;
+    color: #0d0d0d;
+    transform: translateX(550px);
+    opacity: 0;
+}
+
+div.skill_03 {
+    background: url(/portfolio/images/possivility/right/tri_ai.png) no-repeat center;
+}
+
+div.skill_02 {
+    background: url(/portfolio/images/possivility/right/tri_fi.png) no-repeat center;
+}
+
+div.skill_01 {
+    background: url(/portfolio/images/possivility/right/tri_ps.png) no-repeat center;
+}
+
+div.skill_00 {
+    background: url(/portfolio/images/possivility/right/tri_code.png) no-repeat center;
+}
+
+
+/* 컨텐츠1영역끝 */
+
+/* 컨텐츠2 영역시작 */
+
+div.content_2 {
+
+    background: #bfbfbf;
+
+}
+
+div#content_wrap_left {
+    width: 50%;
+    height: 100%;
+    background: #0d0d0d;
+    float: left;
+}
+
+section.content2_inner {
+    position: absolute;
+    left: 50%;
+    margin-left: -700px;
+    top: 0px;
+    z-index: 3;
+}
+
+div.content_left {
+    width: 50%;
+    height: 100%;
+    float: left;
+}
+
+div.content_right {
+    width: 50%;
+    height: 100%;
+    float: left;
+}
+
+div.keyword_bar::after {
+    left: 245px;
+}
+
+div#content_about {
+
+    width: 80px;
+    height: 30px;
+    position: absolute;
+    left: 170px;
+    top: 170px;
+    text-align: center;
+
+}
+
+
+
+p#content_about_text {
+    font: normal 16px/30px "Noto Sans";
+    color: rgb(22, 22, 22);
+}
+
+
+div#keyword_img {
+    width: 300px;
+    height: 400px;
+    position: absolute;
+    left: 170px;
+    top: 210px;
+    background: url(/portfolio/images/keyword/me_00.jpg) no-repeat center;
+    background-size: cover;
+}
+
+div#keyword_bg_wrap {
+    width: 300px;
+    height: 400px;
+    position: absolute;
+    left: 170px;
+    top: 210px;
+    transform: translateX(-800px);
+}
+
+div#keyword_bg {
+    width: 300px;
+    height: 400px;
+    position: relative;
+    left: 0px;
+    top: 0px;
+    background: #5f5f5f;
+}
+
+div#keyword_subbg {
+    width: 280px;
+    height: 380px;
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    background: #5f5f5f;
+    border: solid 1px #f2f2f2;
+}
+
+/* -webkit-transform: rotate(20deg); */
+img.keyword_img {
+    position: absolute;
+    left: 60px;
+    top: 25px;
+}
+
+div#keyword_info_wrap {
+    width: 420px;
+    height: 370px;
+    margin: 0px auto;
+    margin-top: 100px;
+    position: relative;
+    left: 0px;
+    top: 0px;
+}
+
+ul#keyword_info_list {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+ul#keyword_info_list>li {
+    position: relative;
+    left: 0px;
+    top: 0px;
+}
+
+ul#keyword_info_list>li:nth-child(1)::after {
+    content: "";
+    display: block;
+    width: 1px;
+    height: 13px;
+    background: black;
+    position: absolute;
+    left: 75px;
+    top: 160px;
+}
+
+ul#keyword_info_list>li:nth-child(3)::before {
+    content: "";
+    display: block;
+    width: 1px;
+    height: 15px;
+    background: black;
+    position: absolute;
+    right: 75px;
+    top: 160px;
+}
+
+ul#keyword_info_list>li:nth-child(3)::after {
+    content: "";
+    display: block;
+    width: 20px;
+    height: 1px;
+    background: black;
+    position: absolute;
+    right: 170px;
+    top: 100px;
+}
+
+ul#keyword_info_list>li:nth-child(4)::after {
+    content: "";
+    display: block;
+    width: 20px;
+    height: 1px;
+    background: black;
+    position: absolute;
+    right: 170px;
+    bottom: 100px;
+}
+
+div.circle_wrap {
+    opacity: 0;
+}
+
+h2.content_step_text {
+    color: white;
+}
+
+p.circle_text {
+    position: absolute;
+    left: 53px;
+    top: 63px;
+    font: normal 16px "Noto Sans KR";
+    color: white;
+}
+
+div#keyword_text_wrap {
+    width: 415px;
+    height: 170px;
+    margin: 70px auto;
+    text-align: center;
+    transform: translateY(500px);
+}
+
+p#keyword_text_info {
+    font: normal 18px "Noto Sans KR";
+    color: #454545;
+}
+
+/* 컨텐츠2 키워드영역 끝 */
+
+/* 컨텐츠3 스탭영역 시작 */
+
+div.content_3 {
+    background: #737373;
+}
+
+div#step_wrap {
+    width: 100%;
+    height: 735px;
+    position: relative;
+    left: 0px;
+    top: 0px;
+}
+
+div#step_img {
+    width: 400px;
+    height: 500px;
+    position: absolute;
+    left: 50%;
+    margin-left: -200px;
+    top: 120px;
+    background: gray;
+}
+
+div#step_img_inner {
+    width: 380px;
+    height: 480px;
+    background: url(/portfolio/images/step/main_04.jpg) no-repeat center;
+    background-size: cover;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+div.step_bar::after {
+    left: 600px;
+}
+
+
+ul#step_list {
+    width: 100%;
+    height: 100%;
+}
+
+dl.step_dl {
+    width: 300px;
+    height: 330px;
+    background: #aaaaaa;
+    float: left;
+    position: relative;
+    left: 0px;
+    top: 0px;
+    margin-right: 650px;
+    margin-left: 50px;
+    margin-top: 30px
+}
+
+dl.step_dl:nth-child(3) {
+    margin-right: 0px;
+}
+
+dl.step_dl:last-child {
+    margin-right: 0px;
+}
+
+div.step_inner {
+    width: 280px;
+    height: 310px;
+    background: #e4e4e4;
+    margin-left: 10px;
+    margin-top: 10px;
+    border: solid 1px white;
+    box-sizing: border-box;
+    padding: 30px 0px 20px 20px;
+    overflow: hidden;
+
+}
+
+dt.step_dt {
+    font: bold 16px "Noto Sans KR";
+    transform: translateY(-300px);
+}
+
+dd.step_dd {
+    font: normal 13px/24px "Noto Sans KR";
+    margin-top: 25px;
+    transform: translateX(-300px);
+
+}
+
+/* 스탭영역끝 */
+/* 성격영역시작 */
+
+div.content_4 {
+    background: #404040;
+}
+
+h2.personality {
+    color: #f2f2f2;
+}
+
+div.ps_bar::after {
+    left: 550px;
+}
+
+
+div#ps_hash {
+    width: 750px;
+    height: 50px;
+    margin: 120px auto;
+}
+
+div#ps_img_wrap {
+    width: 100%;
+    height: 400px;
+    margin-top: 80px;
+}
+
+p#ps_text_hash {
+    font: normal 16px/50px "Noto Sans KR";
+    color: #f2f2f2;
+    text-align: center;
+
+}
+
+ul#ps_list {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ul#ps_list>li {
+    width: 400px;
+    height: 100%;
+    background: black;
+}
+
+ul#ps_list>li:nth-child(1) {
+
+    background: url(/portfolio/images/ps/black/ps_00.jpg) no-repeat center;
+    background-size: cover;
+
+}
+
+ul#ps_list>li:nth-child(2) {
+
+    background: url(/portfolio/images/ps/black/ps_01.jpg) no-repeat center;
+    background-size: cover;
+
+}
+
+ul#ps_list>li:nth-child(3) {
+
+    background: url(/portfolio/images/ps/black/ps_02.jpg) no-repeat center;
+    background-size: cover;
+
+}
+
+
+ul#ps_list>li:hover:nth-child(1) {
+
+    background: url(/portfolio/images/ps/white/ps_00.jpg) no-repeat center;
+    background-size: cover;
+
+}
+
+ul#ps_list>li:nth-child(2):hover {
+
+    background: url(/portfolio/images/ps/white/ps_01.jpg) no-repeat center;
+    background-size: cover;
+
+}
+
+ul#ps_list>li:nth-child(3):hover {
+
+    background: url(/portfolio/images/ps/white/ps_02.jpg) no-repeat center;
+    background-size: cover;
+
+}
+
+/* 성격영역끝 */
+/* 더보기영역시작 */
+
+div.more_wrap {
+    width: 100%;
+    position: relative;
+    left: 0px;
+    top: 0px;
+}
+
+div.content_5 {
+    height: 450px;
+    background: #0d0d0d;
+    float: left;
+}
+
+div#more_text {
+    width: 100%;
+    height: 150px;
+    float: left;
+    margin-top: 150px;
+    text-align: center;
+}
+
+p#more_see {
+    font: bold 36px "Noto Sans KR";
+    color: white;
+}
+
+p#more_view {
+    margin-top: 20px;
+}
+
+p#more_view>a {
+    font: bold 26px "Noto Sans";
+    color: white;
+
+}
+
+
+/* 더보기영역끝 */
+
+@media screen and (max-width:1400px) {
+    div.content_inner {
+        width: 100%;
+    }
+}

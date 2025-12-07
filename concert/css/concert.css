@@ -1,0 +1,169 @@
+/* 비쥬얼영역시작 */
+div#visual_wrap{
+    width:100%;
+    height:600px;
+    background: red;
+    margin-top: 140px;
+    position:relative;
+    left:0px;
+    top:0px;
+}
+ul#visual_list{
+    width:100%;
+    height:100%;
+}
+ul#visual_list>li{
+    width:100%;
+    height:100%;
+    position: absolute;
+    left:0px;
+    top:0px;
+}
+section.visual{
+    width:1200px;
+    height:100%;
+    margin:0px auto;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    flex-wrap: wrap;
+}
+div.visual_text{
+    width:350px;
+    height:150px;
+    text-align: center;
+}
+p.visual_text_title{
+    font:normal 16px "Noto Sans";
+    color:#ffffff;
+}
+h2.visual_text_subtitle{
+    font:normal 48px "Do Hyeon";
+    margin-top: 10px;
+    color:white;
+}
+
+ul#visual_list>li:nth-child(1){
+    background: url(/icanband_rwd/images/main_visual_17.jpg) no-repeat center;
+    background-size: cover;
+}
+/* 비쥬얼영역끝 */
+
+/* 크리스마스영역시작 */
+
+div#contents_wrap{
+    width:100%;
+    min-width: 768px;
+    height:100%;
+}
+div#christmas_wrap{
+    width:100%;
+    height:700px;
+    background:url(/icanband_rwd/concert/images/christmas4.jpg)no-repeat center;
+    background-size: cover;
+}
+section#christmas{
+    width:1200px;
+    height:100%;
+    margin:0px auto;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+}
+div#christmas_text_title{
+    width:41.66%;
+    height:100px;
+    text-align: center;
+}
+div#christmas_text_subtitle{
+    width:41.66%;
+    height:100px;
+    text-align: center;
+}
+div#christmas_text_songlist{
+    width:41.66%;
+    height:300px;
+    text-align: center;
+    padding-top: 40px;
+    box-sizing: border-box;
+}
+h2.christmas_text1{
+    font:bold 32px/100px "Do Hyeon";
+}
+p.christmas_text2{
+    font:normal 16px/30px "Noto Sans KR";
+}
+p.christmas_text4{
+    font:bold 20px "Do Hyeon";
+    margin-bottom: 30px;
+}
+p.christmas_text5{
+    font:normal 16px/30px "Noto Sans KR";
+}
+/* 크리스마스영역끝 */
+
+/* 프로젝트영역시작 */
+div#project_wrap{
+   width:100%;
+   height:1700px;
+}
+section#project{
+   width:1200px;
+   height:100%;
+   margin:0px auto;
+}
+div#project_text{
+   width:100%;
+   height:1800px;
+   padding-left:180px;
+   padding-top: 130px;
+   box-sizing: border-box;
+}
+h2.project_title{
+   font:bold 20px "Noto Sans";
+   margin-top: 30px;
+}
+p.project_title2{
+   font:bold 20px "Noto Sans";
+   margin-top: 30px;
+}
+p.project_subtitle{
+   margin-top: 30px;
+   font:normal 12px/26px "Noto Sans";
+}
+div#project_text i{
+   color:#c63d3d;
+}
+div#play_wrap{
+   width:100%;
+   height:150px;
+   background: #c63d3d;
+}
+
+button#play_btn{
+   width:1200px;
+   height:100%;
+   margin:0px auto;
+   display:block;
+   background: #c63d3d;
+   font:bold 48px "Noto Sans KR";
+   color:white;
+}
+
+@media screen and (max-width:1200px){
+   section#christmas{
+   width:100%;
+   }
+   section.visual{
+      width:100%;
+   }
+   section#project{
+      width:100%;
+   }
+   section#play{
+      width:100%;
+   }
+}
+

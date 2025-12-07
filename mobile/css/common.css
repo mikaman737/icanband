@@ -1,0 +1,204 @@
+/* 공통메뉴시작 */
+.hidden{
+    width:1px;
+    height:1px;
+    font-size: 0px;
+    line-height: 0px;
+    position: absolute;
+}
+button{
+   border:none;
+}
+a{
+   text-decoration: none;
+   color:black;
+}
+ul#skipmenu_list>li>a:focus{
+  width:100%;
+  height:16px;
+  background: black;
+  color:white;
+  display: block;
+  font-size: 16px;
+  line-height: 16px;
+  z-index: 999;
+  text-align: center;
+}
+/* 공통메뉴끝 */
+
+/* 헤더영역시작 */
+header{
+    width:100%;
+    height:45px;
+    padding:0px 12px;
+    box-sizing: border-box;
+    position: relative;
+    left:0px;
+    top:0px;
+}
+
+h1#logo{
+    width:100px;
+    height:45px;
+    line-height: 67px;
+    float: left;
+}
+
+h1#logo img{
+   width:105px;
+   height:35px;
+}
+
+i.menu_btn{
+    position:absolute;
+    right:16px;
+    top:6px;
+    color:rgb(77, 77, 77);
+}
+
+nav#mobile_menu{
+   width:300px;
+   height:100%;
+   position:absolute;
+   right:0px;
+   top:0px;
+   z-index: 11112;
+   background: white;
+}
+ul#mobilelogin_menu{
+    width:180px;
+    height:20px;
+    position:absolute;
+    left:30px;
+    top:30px;  
+}
+ul#mobilelogin_menu>li{
+    width:40%;
+    height:100%;
+    float:left;
+    text-align: center;
+    background:#c63d3d;
+    margin-right: 20px;
+    border-radius: 20px;
+}
+ul#mobilelogin_menu>li>a{
+    font:normal 14px "Do Hyeon";
+    color:white;
+}
+ul#mobilelogin_menu>li:last-child{
+    margin-right: 0px;
+}
+ul#menu_list{
+   width:100%;
+   height:1000px;
+   background: white;
+}
+ul#menu_list>li{
+    width:100%;
+    height:55px;
+    font:normal 14px/55px "Noto Sans";
+    position:relative; 
+    left:0px;
+    top:70px; 
+    overflow: hidden;
+    border-bottom: solid 1px rgb(201, 201, 201);
+    box-sizing:border-box;
+}
+ul#menu_list>li>a{
+   display:block;
+   width:100%;
+   height:55px;
+   text-indent: 30px;
+   
+}
+ul.submenu_list>li{
+    border-bottom: solid 1px gray;
+}
+
+i.x_mark{
+    position:absolute;
+    right:30px;
+    top:30px;
+    color:#c63d3d;
+    font-size: 20px;
+}
+
+i.plus_mark{
+    color:#c63d3d;
+}
+span.mobile_icon{
+    position:absolute;
+    right:30px;
+    top:0px;
+}
+ul.mobilesubmenu_list>li{
+    width:100%;
+    height:55px;
+    background:#f5f5f5;
+    font:normal 13px/50px "NanumBarunGothic";
+    border-bottom:solid 1px #dbdbdb;
+    box-sizing:border-box;
+    text-indent:40px; 
+}
+div#mobile_graylayer{ /* 전체를 어둡게 해주는 div 스타일 지정 */
+    width:100%; height:100%; background:black; opacity:0.8; position:fixed; left:0px; top:0px; 
+    display:none; z-index: 11111;
+}
+span.mobile_icon{
+    -webkit-transition:0.4s ease; 
+}
+span.mobile_selected{ /* 모바일메뉴 화살표 아이콘 활성화 스타일 지정 (회전) */
+    -webkit-transform:rotate(180deg); 
+    font:normal 1px "Noto Sans";
+  
+}
+
+/* 헤더영역끝 */
+
+/* 푸터영역시작 */
+footer{
+   width:100%;
+   height:80px;
+   background: white;
+   padding:0px 12px;
+   box-sizing: border-box;
+}
+nav#home_list{
+   width:100%;
+   height:100%;
+}
+ul#home_list{
+   width:100%;
+   height:100%;
+   display:flex;
+   flex-direction: row;
+   flex-wrap: wrap;
+   justify-content: center;
+   text-align: center;
+   align-content: center;
+}
+ul#home_list>li{
+   width:20%;
+   height:100%;
+   padding-top: 10px;
+   box-sizing: border-box;
+}
+p.home_text{
+   width:100%;
+   height:20px;
+}
+ul#home_list>li>a{
+   font:normal 12px/50px "Noto Sans";
+}
+/* 푸터영역끝 */
+
+
+
+
+
+
+
+
+
+
+
